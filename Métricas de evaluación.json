@@ -1,0 +1,54 @@
+{
+  "filas_originales": 1000,
+  "filas_analizadas": 1000,
+  "duplicados_eliminados": 0,
+  "faltantes_por_columna": {
+    "horas_estudio_semanal": 0,
+    "nota_anterior": 0,
+    "tasa_asistencia": 0,
+    "horas_sueno": 150,
+    "edad": 0,
+    "nivel_dificultad": 0,
+    "tiene_tutor": 0,
+    "horario_estudio_preferido": 100,
+    "estilo_aprendizaje": 50,
+    "nota_final": 0,
+    "aprobado": 0
+  },
+  "aprobados": 898,
+  "suspensos": 102,
+  "nota_media": 71.44139999999999,
+  "nota_mediana": 71.4,
+  "train": 800,
+  "test": 200,
+  "regresion": {
+    "MAE": 6.068811032580784,
+    "RMSE": 7.398707694576727,
+    "R2": 0.40314427865711144,
+    "MAE_baseline": 7.883475,
+    "cv_MAE_media": 6.061249202420259,
+    "cv_MAE_desv": 0.5182892053891245,
+    "cv_R2_media": 0.35212523283175357
+  },
+  "clasificacion": {
+    "accuracy": 0.7,
+    "precision": 0.9477611940298507,
+    "recall": 0.7055555555555556,
+    "F1": 0.8089171974522293,
+    "ROC_AUC": 0.8122222222222222,
+    "accuracy_baseline": 0.9,
+    "matriz_confusion": [
+      [
+        13,
+        7
+      ],
+      [
+        53,
+        127
+      ]
+    ],
+    "cv_F1_media": 0.8416644911364688,
+    "cv_AUC_media": 0.8088459895904749,
+    "cv_balanced_accuracy_media": 0.7231029183235066
+  }
+}
